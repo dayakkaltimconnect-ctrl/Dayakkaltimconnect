@@ -1,11 +1,8 @@
 # Dayak Kaltim Connect
-Platform Komunitas Budaya Dayak se-Kalimantan Timur
 
-## Cara Jalankan Lokal
+Prototype awal untuk platform komunitas budaya Dayak se-Kalimantan Timur.
+
+## 🚀 Jalankan di lokal
 ```bash
 npm install
 npm run dev
-```
-
-## Deploy ke Vercel
-Cukup push ke GitHub dan hubungkan ke Vercel.
